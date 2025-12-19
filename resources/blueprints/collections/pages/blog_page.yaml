@@ -1,0 +1,75 @@
+title: Blog-page
+sections:
+  main:
+    display: Main
+    fields:
+      -
+        handle: title
+        field:
+          type: text
+          required: true
+          validate:
+            - required
+      -
+        handle: heading
+        field:
+          input_type: text
+          antlers: false
+          display: heading
+          type: text
+          icon: text
+          listable: hidden
+          instructions_position: above
+          visibility: visible
+      -
+        import: blog-fieldset
+  sidebar:
+    display: Sidebar
+    fields:
+      -
+        handle: slug
+        field:
+          type: slug
+          localizable: true
+      -
+        handle: parent
+        field:
+          type: entries
+          collections:
+            - pages
+          max_items: 1
+          listable: false
+          localizable: true
+  quote-section:
+    display: Quote-section
+    fields:
+      -
+        handle: quoteHeading
+        field:
+          input_type: text
+          antlers: false
+          display: quoteHeading
+          type: text
+          icon: text
+          listable: hidden
+          instructions_position: above
+          visibility: visible
+      -
+        handle: quotetext
+        field:
+          antlers: false
+          display: quoteText
+          type: textarea
+          icon: textarea
+          listable: hidden
+          instructions_position: above
+          visibility: visible
+      -
+        handle: get_a_free_quote
+        field:
+          display: 'Get a free quote'
+          type: button_group
+          icon: button_group
+          listable: hidden
+          instructions_position: above
+          visibility: visible

@@ -1,0 +1,49 @@
+title: blog-fieldset
+fields:
+  -
+    handle: blogsection
+    field:
+      fields:
+        -
+          handle: blogheading
+          field:
+            input_type: text
+            antlers: false
+            display: blogHeading
+            type: text
+            icon: text
+            listable: hidden
+            instructions_position: above
+            visibility: visible
+        -
+          handle: blogimage
+          field:
+            mode: list
+            container: assets
+            restrict: false
+            allow_uploads: true
+            show_filename: true
+            display: blogImage
+            type: assets
+            icon: assets
+            listable: hidden
+            instructions_position: above
+            visibility: visible
+        -
+          handle: blogtext
+          field:
+            antlers: false
+            display: blogText
+            type: textarea
+            icon: textarea
+            listable: hidden
+            instructions_position: above
+            visibility: visible
+      mode: table
+      reorderable: true
+      display: BlogSection
+      type: grid
+      icon: grid
+      listable: hidden
+      instructions_position: above
+      visibility: visible
